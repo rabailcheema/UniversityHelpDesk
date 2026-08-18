@@ -1,0 +1,152 @@
+[
+    {
+        "course_code": "CS101",
+        "title": "Introduction to Programming",
+        "department": "Computer Science",
+        "credits": 3,
+        "faculty": "Dr. Ahmed Malik",
+        "available_seats": 35,
+        "semester_offered": "Fall",
+        "prerequisite": null
+    },
+    {
+        "course_code": "CS201",
+        "title": "Data Structures",
+        "department": "Computer Science",
+        "credits": 3,
+        "faculty": "Dr. Sarah Khan",
+        "available_seats": 30,
+        "semester_offered": "Fall",
+        "prerequisite": "CS101"
+    },
+    {
+        "course_code": "CS301",
+        "title": "Operating Systems",
+        "department": "Computer Science",
+        "credits": 3,
+        "faculty": "Dr. Bilal Hassan",
+        "available_seats": 20,
+        "semester_offered": "Spring",
+        "prerequisite": "CS201"
+    },
+    {
+        "course_code": "CS305",
+        "title": "Database Systems",
+        "department": "Computer Science",
+        "credits": 3,
+        "faculty": "Dr. Maryam Ali",
+        "available_seats": 25,
+        "semester_offered": "Spring",
+        "prerequisite": "CS201"
+    },
+    {
+        "course_code": "CS401",
+        "title": "Artificial Intelligence",
+        "department": "Computer Science",
+        "credits": 3,
+        "faculty": "Dr. Usman Tariq",
+        "available_seats": 15,
+        "semester_offered": "Fall",
+        "prerequisite": "CS301"
+    },
+    {
+        "course_code": "SE201",
+        "title": "Software Engineering",
+        "department": "Software Engineering",
+        "credits": 3,
+        "faculty": "Dr. Sana Farooq",
+        "available_seats": 30,
+        "semester_offered": "Fall",
+        "prerequisite": null
+    },
+    {
+        "course_code": "SE301",
+        "title": "Software Design",
+        "department": "Software Engineering",
+        "credits": 3,
+        "faculty": "Dr. Hamza Siddiqui",
+        "available_seats": 25,
+        "semester_offered": "Spring",
+        "prerequisite": "SE201"
+    },
+    {
+        "course_code": "EE101",
+        "title": "Circuit Analysis",
+        "department": "Electrical Engineering",
+        "credits": 3,
+        "faculty": "Dr. Ayesha Noor",
+        "available_seats": 35,
+        "semester_offered": "Fall",
+        "prerequisite": null
+    },
+    {
+        "course_code": "EE201",
+        "title": "Digital Logic",
+        "department": "Electrical Engineering",
+        "credits": 3,
+        "faculty": "Dr. Ahmed Malik",
+        "available_seats": 28,
+        "semester_offered": "Spring",
+        "prerequisite": "EE101"
+    },
+    {
+        "course_code": "EE301",
+        "title": "Embedded Systems",
+        "department": "Electrical Engineering",
+        "credits": 3,
+        "faculty": "Dr. Sarah Khan",
+        "available_seats": 20,
+        "semester_offered": "Fall",
+        "prerequisite": "EE201"
+    },
+    {
+        "course_code": "BT101",
+        "title": "Cell Biology",
+        "department": "Biotechnology",
+        "credits": 3,
+        "faculty": "Dr. Bilal Hassan",
+        "available_seats": 40,
+        "semester_offered": "Fall",
+        "prerequisite": null
+    },
+    {
+        "course_code": "BT201",
+        "title": "Genetics",
+        "department": "Biotechnology",
+        "credits": 3,
+        "faculty": "Dr. Maryam Ali",
+        "available_seats": 25,
+        "semester_offered": "Spring",
+        "prerequisite": "BT101"
+    },
+    {
+        "course_code": "BT301",
+        "title": "Molecular Biology",
+        "department": "Biotechnology",
+        "credits": 3,
+        "faculty": "Dr. Usman Tariq",
+        "available_seats": 18,
+        "semester_offered": "Fall",
+        "prerequisite": "BT201"
+    },
+    {
+        "course_code": "BBA101",
+        "title": "Principles of Management",
+        "department": "Business",
+        "credits": 3,
+        "faculty": "Dr. Sana Farooq",
+        "available_seats": 40,
+        "semester_offered": "Fall",
+        "prerequisite": null
+    },
+    {
+        "course_code": "BBA201",
+        "title": "Marketing Fundamentals",
+        "department": "Business",
+        "credits": 3,
+        "faculty": "Dr. Hamza Siddiqui",
+        "available_seats": 35,
+        "semester_offered": "Spring",
+        "prerequisite": "BBA101"
+    }
+]

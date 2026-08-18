@@ -1,0 +1,86 @@
+[
+    {
+        "student_id": "S001",
+        "student_name": "Ali Ahmed",
+        "building": null,
+        "room": null,
+        "status": "Pending"
+    },
+    {
+        "student_id": "S003",
+        "student_name": "Hassan Raza",
+        "building": "Pine Hall",
+        "room": "B-275",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S005",
+        "student_name": "Zain Ali",
+        "building": null,
+        "room": null,
+        "status": "Pending"
+    },
+    {
+        "student_id": "S007",
+        "student_name": "Omar Sheikh",
+        "building": null,
+        "room": null,
+        "status": "Pending"
+    },
+    {
+        "student_id": "S009",
+        "student_name": "Bilal Hussain",
+        "building": "Cedar Hall",
+        "room": "B-289",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S011",
+        "student_name": "Usman Farooq",
+        "building": "Maple Hall",
+        "room": "A-150",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S012",
+        "student_name": "Iqra Hashmi",
+        "building": "Oak Hall",
+        "room": "B-247",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S015",
+        "student_name": "Daniyal Chaudhry",
+        "building": "Pine Hall",
+        "room": "C-256",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S016",
+        "student_name": "Laiba Siddiqui",
+        "building": "Cedar Hall",
+        "room": "C-246",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S017",
+        "student_name": "Noor Khan",
+        "building": "Cedar Hall",
+        "room": "B-163",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S018",
+        "student_name": "Ahmed Malik",
+        "building": "Oak Hall",
+        "room": "A-112",
+        "status": "Allocated"
+    },
+    {
+        "student_id": "S020",
+        "student_name": "Hamza Ali",
+        "building": "Maple Hall",
+        "room": "A-159",
+        "status": "Allocated"
+    }
+]

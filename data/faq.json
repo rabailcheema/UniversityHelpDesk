@@ -1,0 +1,85 @@
+[
+    {
+        "question": "What are the library timings?",
+        "keywords": [
+            "library",
+            "timings",
+            "hours"
+        ],
+        "answer": "The Central Library is open Monday to Saturday from 8:00 AM to 10:00 PM."
+    },
+    {
+        "question": "How do I apply for hostel accommodation?",
+        "keywords": [
+            "hostel",
+            "apply",
+            "accommodation"
+        ],
+        "answer": "Submit your hostel application through the student portal before the announced deadline."
+    },
+    {
+        "question": "How can I pay my tuition fee?",
+        "keywords": [
+            "fee",
+            "payment",
+            "tuition"
+        ],
+        "answer": "Fees can be paid through bank transfer or the CVU online student portal."
+    },
+    {
+        "question": "What is the minimum attendance requirement?",
+        "keywords": [
+            "attendance",
+            "classes"
+        ],
+        "answer": "Students must maintain at least 75% attendance to be eligible for final examinations."
+    },
+    {
+        "question": "How do I request an official transcript?",
+        "keywords": [
+            "transcript",
+            "documents"
+        ],
+        "answer": "Transcript requests can be submitted through Student Affairs."
+    },
+    {
+        "question": "When does course registration open?",
+        "keywords": [
+            "registration",
+            "courses"
+        ],
+        "answer": "Course registration opens two weeks before the start of each semester."
+    },
+    {
+        "question": "How do I replace my student ID card?",
+        "keywords": [
+            "id",
+            "student card"
+        ],
+        "answer": "Visit Student Affairs with a valid ID and pay the replacement fee."
+    },
+    {
+        "question": "Where is the Admissions Office?",
+        "keywords": [
+            "admissions",
+            "office"
+        ],
+        "answer": "The Admissions Office is located in the Administration Building, Ground Floor."
+    },
+    {
+        "question": "How do I apply for a scholarship?",
+        "keywords": [
+            "scholarship",
+            "financial aid"
+        ],
+        "answer": "Scholarship applications are submitted online at the start of every academic year."
+    },
+    {
+        "question": "What are the university office hours?",
+        "keywords": [
+            "office",
+            "hours"
+        ],
+        "answer": "Administrative offices operate Monday to Friday from 9:00 AM to 5:00 PM."
+    }
+]

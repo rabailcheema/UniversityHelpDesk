@@ -1,0 +1,344 @@
+[
+    {
+        "student_id": "S001",
+        "name": "Ali Ahmed",
+        "email": "ali.ahmed001@cvu.edu",
+        "phone": "+92-300-9904982",
+        "program": "BS Computer Science",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 2.3,
+        "advisor": "Dr. Sarah Khan",
+        "registered_courses": [
+            "CS101",
+            "CS201",
+            "CS301",
+            "CS305",
+            "CS401"
+        ],
+        "hostel_status": "Pending"
+    },
+    {
+        "student_id": "S002",
+        "name": "Fatima Khan",
+        "email": "fatima.khan002@cvu.edu",
+        "phone": "+92-301-6812648",
+        "program": "BS Computer Science",
+        "semester": 1,
+        "year_of_admission": 2026,
+        "cgpa": 2.63,
+        "advisor": "Dr. Ahmed Malik",
+        "registered_courses": [
+            "CS101"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S003",
+        "name": "Hassan Raza",
+        "email": "hassan.raza003@cvu.edu",
+        "phone": "+92-302-3617244",
+        "program": "BS Computer Science",
+        "semester": 4,
+        "year_of_admission": 2025,
+        "cgpa": 2.97,
+        "advisor": "Dr. Sarah Khan",
+        "registered_courses": [
+            "CS101",
+            "CS201",
+            "CS301",
+            "CS305"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S004",
+        "name": "Ayesha Malik",
+        "email": "ayesha.malik004@cvu.edu",
+        "phone": "+92-303-9445365",
+        "program": "BS Computer Science",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 2.39,
+        "advisor": "Dr. Sarah Khan",
+        "registered_courses": [
+            "CS101",
+            "CS201",
+            "CS301",
+            "CS305",
+            "CS401"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S005",
+        "name": "Zain Ali",
+        "email": "zain.ali005@cvu.edu",
+        "phone": "+92-304-8587372",
+        "program": "BS Computer Science",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 3.03,
+        "advisor": "Dr. Sarah Khan",
+        "registered_courses": [
+            "CS101",
+            "CS201",
+            "CS301",
+            "CS305",
+            "CS401"
+        ],
+        "hostel_status": "Pending"
+    },
+    {
+        "student_id": "S006",
+        "name": "Maryam Noor",
+        "email": "maryam.noor006@cvu.edu",
+        "phone": "+92-305-4009264",
+        "program": "BS Computer Science",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 3.05,
+        "advisor": "Dr. Sarah Khan",
+        "registered_courses": [
+            "CS101",
+            "CS201",
+            "CS301",
+            "CS305",
+            "CS401"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S007",
+        "name": "Omar Sheikh",
+        "email": "omar.sheikh007@cvu.edu",
+        "phone": "+92-306-2963129",
+        "program": "BS Software Engineering",
+        "semester": 2,
+        "year_of_admission": 2026,
+        "cgpa": 2.68,
+        "advisor": "Dr. Hamza Siddiqui",
+        "registered_courses": [
+            "CS101",
+            "SE201"
+        ],
+        "hostel_status": "Pending"
+    },
+    {
+        "student_id": "S008",
+        "name": "Sara Iqbal",
+        "email": "sara.iqbal008@cvu.edu",
+        "phone": "+92-307-1747559",
+        "program": "BS Software Engineering",
+        "semester": 5,
+        "year_of_admission": 2024,
+        "cgpa": 3.64,
+        "advisor": "Dr. Sana Farooq",
+        "registered_courses": [
+            "CS101",
+            "SE201",
+            "SE301",
+            "CS201"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S009",
+        "name": "Bilal Hussain",
+        "email": "bilal.hussain009@cvu.edu",
+        "phone": "+92-308-6586984",
+        "program": "BS Software Engineering",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 3.32,
+        "advisor": "Dr. Hamza Siddiqui",
+        "registered_courses": [
+            "CS101",
+            "SE201",
+            "SE301",
+            "CS201"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S010",
+        "name": "Hina Ahmed",
+        "email": "hina.ahmed010@cvu.edu",
+        "phone": "+92-309-1138894",
+        "program": "BS Software Engineering",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 2.42,
+        "advisor": "Dr. Sana Farooq",
+        "registered_courses": [
+            "CS101",
+            "SE201",
+            "SE301",
+            "CS201"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S011",
+        "name": "Usman Farooq",
+        "email": "usman.farooq011@cvu.edu",
+        "phone": "+92-310-3391277",
+        "program": "BS Electrical Engineering",
+        "semester": 5,
+        "year_of_admission": 2024,
+        "cgpa": 2.35,
+        "advisor": "Dr. Bilal Hassan",
+        "registered_courses": [
+            "EE101",
+            "EE201",
+            "EE301"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S012",
+        "name": "Iqra Hashmi",
+        "email": "iqra.hashmi012@cvu.edu",
+        "phone": "+92-311-2542666",
+        "program": "BS Electrical Engineering",
+        "semester": 1,
+        "year_of_admission": 2026,
+        "cgpa": 2.4,
+        "advisor": "Dr. Ayesha Noor",
+        "registered_courses": [
+            "EE101"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S013",
+        "name": "Talha Butt",
+        "email": "talha.butt013@cvu.edu",
+        "phone": "+92-312-9736333",
+        "program": "BS Electrical Engineering",
+        "semester": 7,
+        "year_of_admission": 2023,
+        "cgpa": 3.42,
+        "advisor": "Dr. Ayesha Noor",
+        "registered_courses": [
+            "EE101",
+            "EE201",
+            "EE301"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S014",
+        "name": "Amna Aslam",
+        "email": "amna.aslam014@cvu.edu",
+        "phone": "+92-313-7282438",
+        "program": "BS Electrical Engineering",
+        "semester": 1,
+        "year_of_admission": 2026,
+        "cgpa": 3.89,
+        "advisor": "Dr. Bilal Hassan",
+        "registered_courses": [
+            "EE101"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S015",
+        "name": "Daniyal Chaudhry",
+        "email": "daniyal.chaudhry015@cvu.edu",
+        "phone": "+92-314-7446410",
+        "program": "BS Biotechnology",
+        "semester": 8,
+        "year_of_admission": 2023,
+        "cgpa": 2.61,
+        "advisor": "Dr. Usman Tariq",
+        "registered_courses": [
+            "BT101",
+            "BT201",
+            "BT301"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S016",
+        "name": "Laiba Siddiqui",
+        "email": "laiba.siddiqui016@cvu.edu",
+        "phone": "+92-315-1141145",
+        "program": "BS Biotechnology",
+        "semester": 3,
+        "year_of_admission": 2025,
+        "cgpa": 3.01,
+        "advisor": "Dr. Maryam Ali",
+        "registered_courses": [
+            "BT101",
+            "BT201",
+            "BT301"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S017",
+        "name": "Noor Khan",
+        "email": "noor.khan017@cvu.edu",
+        "phone": "+92-316-3181386",
+        "program": "BS Biotechnology",
+        "semester": 4,
+        "year_of_admission": 2025,
+        "cgpa": 3.91,
+        "advisor": "Dr. Maryam Ali",
+        "registered_courses": [
+            "BT101",
+            "BT201",
+            "BT301"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S018",
+        "name": "Ahmed Malik",
+        "email": "ahmed.malik018@cvu.edu",
+        "phone": "+92-317-1476543",
+        "program": "Bachelor of Business Administration",
+        "semester": 2,
+        "year_of_admission": 2026,
+        "cgpa": 3.01,
+        "advisor": "Dr. Sana Farooq",
+        "registered_courses": [
+            "BBA101",
+            "BBA201"
+        ],
+        "hostel_status": "Allocated"
+    },
+    {
+        "student_id": "S019",
+        "name": "Sana Raza",
+        "email": "sana.raza019@cvu.edu",
+        "phone": "+92-318-6090817",
+        "program": "Bachelor of Business Administration",
+        "semester": 4,
+        "year_of_admission": 2025,
+        "cgpa": 3.05,
+        "advisor": "Dr. Sana Farooq",
+        "registered_courses": [
+            "BBA101",
+            "BBA201"
+        ],
+        "hostel_status": "Not Applied"
+    },
+    {
+        "student_id": "S020",
+        "name": "Hamza Ali",
+        "email": "hamza.ali020@cvu.edu",
+        "phone": "+92-319-2123858",
+        "program": "Bachelor of Business Administration",
+        "semester": 4,
+        "year_of_admission": 2025,
+        "cgpa": 3.13,
+        "advisor": "Dr. Sana Farooq",
+        "registered_courses": [
+            "BBA101",
+            "BBA201"
+        ],
+        "hostel_status": "Allocated"
+    }
+]
